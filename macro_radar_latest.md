@@ -1,78 +1,80 @@
-# 每周宏观热点雷达 · 2026-11-30
+# 每周宏观热点雷达 · 2026-12-07
 
 > 窗口：未来 **14 天** 日历 + 过去 **7 天** 新闻
 > 来源：Google News RSS · Google Trends RSS · EIA RSS · FRED release calendar · Fed FOMC calendar
-> 生成：2026-11-30 11:07 BJT
+> 生成：2026-12-07 10:58 BJT
 
 ## 1. 未来 14 天日历
 
 | 北京日期 | 星期 | 北京 | 美东 | 事件 | 重要度 | 来源 | 备注 |
 |---|---|---|---:|---|---|---|---|
-| 2026-12-02 | Wed | 23:30 | 12-02 10:30 | EIA Weekly Petroleum Status Report | ★★★ | EIA | 库存/产量/炼化；能源腿核心 |
-| 2026-12-03 | Thu | 23:30 | 12-03 10:30 | EIA Natural Gas Storage Report | ★★ | EIA | 天然气库存 |
-| 2026-12-04 | Fri | 21:30 | 12-04 08:30 | Employment Situation | ★★★ | FRED | 时间按惯例，以官方为准 |
 | 2026-12-09 | Wed | 23:30 | 12-09 10:30 | EIA Weekly Petroleum Status Report | ★★★ | EIA | 库存/产量/炼化；能源腿核心 |
 | 2026-12-10 | Thu | 03:00 | 12-09 14:00 | FOMC 决议 + 发布会 | ★★★ | Fed | 决议 14:00 ET，发布会 14:30 ET |
 | 2026-12-10 | Thu | 21:30 | 12-10 08:30 | CPI | ★★★ | FRED | 时间按惯例，以官方为准 |
 | 2026-12-10 | Thu | 23:30 | 12-10 10:30 | EIA Natural Gas Storage Report | ★★ | EIA | 天然气库存 |
+| 2026-12-15 | Tue | 21:30 | 12-15 08:30 | PPI | ★★ | FRED | 时间按惯例，以官方为准 |
+| 2026-12-16 | Wed | 22:15 | 12-16 09:15 | Industrial Production | ★★ | FRED | 时间按惯例，以官方为准 |
+| 2026-12-16 | Wed | 23:30 | 12-16 10:30 | EIA Weekly Petroleum Status Report | ★★★ | EIA | 库存/产量/炼化；能源腿核心 |
+| 2026-12-17 | Thu | 23:30 | 12-17 10:30 | EIA Natural Gas Storage Report | ★★ | EIA | 天然气库存 |
 
 ## 2. Google News（过去 7 天）
 
 ### Oil
-- [Azerbaijan's Oil Decline Is Changing Europe's Favourite Barrel](https://news.google.com/rss/articles/CBMipgFBVV95cUxPSi0zUnNaR2xhZ2hnTzEydWg4R2ljdUZuZXhBT205SHpPWjd1cGdQTDlKY1gtby1lbThLSVNKazhHd1k5M19xS3ZLYXhUbGZwUW9DTXBUWllOZmVFcGtKVmZxYkxobmJKQm9hUUYxYjM5a1RvRWlzSnZod1R1Sl8wbE5jZ19HTkpfUWhoZkN6M0tjd2p3Ym5lMlBuQ3BDSkttazZ4ZmNR0gGrAUFVX3lxTE5HMXZwUlJuaDhhcnRycVVyN1cwcXJqOEZnaVNhSHR3S3ZBcmQ1Z1V6UEpNVmV2a3h3UERYUTdwaExGLW5Ua1B6d1RmRWJOY1laYk1oQWlXUkdhcm9kbVVLTDNVcjhpOS1US3JEdW9IWHl4TUNnUHdnLVlweUtZWW84cV9NUmliUWxFb1F5SDlBaFl3SEU0ekxYdW5CVmVJeUZYYVZMcnYydU9iWQ?oc=5) — Crude Oil Prices Today | OilPrice.com · 2026-11-30 08:00
-- [Why unrest in the Strait of Hormuz is leading to rising oil and gasoline prices](https://news.google.com/rss/articles/CBMipgFBVV95cUxQYV9hZVVCdEgxZVc0S1QzNGtXQmYxN25zTGp2eWFPQU5JNHFMZ3dDTENuYkQwRE1EUm9VRnVPTi1QN2hyU240YnZyeHd6allSczV2WUpIdlAzTHBTNkg3aDJmejc0Z2wycGZYRkZ2aEIxYnY1VlYtdTFxTExRNTBrTWtRWEtMWUo4VkxDRjVJUVBVWVNhektsaHpqcnZvTjJkSndLR1lR0gGrAUFVX3lxTE9aZDdiY0E0V1NsYjdYQlZaY3ZQdjR0QVA5QVoxa0tNTTlvMEE2QTJFRTU3X2lwVklxSXdJUGxEVl9iaU9VLW1PdW4xa0FoeHEwbXFVelVJcTBiU0lRd3N3NG82Y01PRFNmb1MtbDk3REdQOFhUSnFCZ1RqRDc0cEtpX0kzbmtiWTFUeDRjaTNDRzd5TWdQWGJIUXJLZnByTlJHYUg4YlRuUnUzUQ?oc=5) — ABC News - Breaking News, Latest News and Videos · 2026-11-29 19:07
-- [Occidental Oil Prices Jump as Supply Concerns Lift Crude](https://news.google.com/rss/articles/CBMikAFBVV95cUxQakxHSUxsOFEybW94UVozellhWmZqeVFkT0dnbXJfSHRNY1JoYnpCd0lfNkNQRUxtNjZKTEh4U1kwZjNRak8xS1JjT1l1MV9fRjRWQ1dBVGU3d1hvcGt6SDk2TFZkZXpNV01EaHM2SGpzeXhkV3huOGRweHNoYjdNamJra3ppWmFUcUUyRUNYTnI?oc=5) — EnergyNow.com · 2026-11-29 08:10
-- [Morgan Stanley Maintains Oil Price Forecasts and Predicts Slow Recovery in Supply](https://news.google.com/rss/articles/CBMisgFBVV95cUxOcVY3RWdLY082Q013ZXJCODVJdGV2NnpfZWlNT2hlZWsxR3Z5WktpNUkyN0lBd0pmNFd2dUxmTDAzQWNkMGY1RnBkT1JRcUkwQUQ0VHN2VjVIM21mTDBXVk9ha19obWRBSHdsX05NbnNWcEVxVXI0Y2ZfVHFLcm9sdDRtUFAyZkJGMXpLX0FRUUZrMUdrVmJONmdTMTF6UXNHcUQ0dDRxVVRmZlQyZkhmcmln?oc=5) — EnergyNow.com · 2026-11-29 07:17
-- [Iran War Upends IEA’s Oil Market Outlook as Global Supply and Demand to Contract in 2026](https://news.google.com/rss/articles/CBMiugFBVV95cUxPak5XcGxWUXBlNVhTbFd3RkFvM2dzMUdvcm84a3Nzc2hxLVJYMU1zOHBsYlY0eV90Z2NlY0xDajNSdUxweFJ6WVprRjNzOHVrT0cwbXM0LUZvRHRmdF9VMEN0NUZpZ1VjYjFNeEdiSHZ1SHpyZ2otTVhyLXVsb09yVm1NUUhQM2dMMUNkQjFCalh1a2Y3bjlqX1ZNOHFVRDM5Ylh2clBwd0JmTUFtcmZUeUUyRnhsRXNjeUE?oc=5) — EnergyNow.com · 2026-11-29 06:50
+- [How the Iran War Is Permanently Reshaping Global Energy Markets](https://news.google.com/rss/articles/CBMisAFBVV95cUxOZUhZV0p0QlRwTkZoTWd2RkcxejktanIwd1BYeDJWWTJTOEtGaXdVcm1TNmVXQkFxX3dORTc5UFQ1bUM4blJnb0hxMUVya3FTYk5POVlJVWlNSjBWLWxVVFJDSzdESWlvckEta2FOeVQtWFBWVGJCS2ZGZjVrcHZoRVI5ZGpURzluWkNzaGlsQzRTV1V1MkhhN3VvUy10RklBYWh0MzVOTk5aRlgtWm5qTNIBtgFBVV95cUxOVkJoTFZLSUpoRVR5Q0t1eGxXUVFTRnNxQUd0cnF4SzBzTlVqN2pzQlJWVE1raVIwZUhBcmQ3NElmeUlkblFadHNBd0xCOE1JVUd5elZPc0dlVE5nYU1pSS1obzdpR29rOFhTYWRZRU1jZkU4a1RUeVJ3d3RVZWpXUEV0RjFyLVFkbEk3OEd3WktJRWRoYTRIOWxjbmtVdVNGT0FrWHRHMTNsOVJUY0hLYWY1TnFMQQ?oc=5) — Crude Oil Prices Today | OilPrice.com · 2026-12-07 00:00
+- [Global Oil Price Retreats After Hitting 4-Year High on Concern of US-Iran War Escalation](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNd0ZIZjhiYjU3d20tSzV1WTF6V2NqUVZCWkxPeDczTGdsX1RBakFTd0FBblE5RGRmNXdfYlRiMllUa251WHYxS2RCc1dRZmZSUllmakQySHBCZDhhNmRZQVlIOFk3Z3ZfeGl3NXVFUk1VdGE2bC1vc1BodW5lU2cxQ3RYZ3puLUluUWNzY01ncUtfdGdiT210emt0UjljMEszcWFUc05PX08xUDIxbWhTRGdMNVlTUlBJZ2lJ?oc=5) — EnergyNow.com · 2026-12-06 21:13
+- [Morgan Stanley Maintains Oil Price Forecasts and Predicts Slow Recovery in Supply](https://news.google.com/rss/articles/CBMisgFBVV95cUxOcVY3RWdLY082Q013ZXJCODVJdGV2NnpfZWlNT2hlZWsxR3Z5WktpNUkyN0lBd0pmNFd2dUxmTDAzQWNkMGY1RnBkT1JRcUkwQUQ0VHN2VjVIM21mTDBXVk9ha19obWRBSHdsX05NbnNWcEVxVXI0Y2ZfVHFLcm9sdDRtUFAyZkJGMXpLX0FRUUZrMUdrVmJONmdTMTF6UXNHcUQ0dDRxVVRmZlQyZkhmcmln?oc=5) — EnergyNow.com · 2026-12-06 21:12
+- [Brent Crude Oil Price Jumps After Attack on Iran’s South Pars Field](https://news.google.com/rss/articles/CBMimwFBVV95cUxON1BJTnRPVzRvWThVQmxiYVA5SDRZc1lJVXhCeENHMGVpaThRRTVJN0hvbGtXaWsxZmc2VEctOE1SRjhhR0lRcUVWeVdtdGJZbzVIWUpNelVha0M2aFctTEZzYUxKOHpiVkpvMlp6LVotLXF1MVlrWTNFemRsVjlmcE1Rd2hoT2FTUElLLUVCUEN1ZUhXTjRjdDNoZw?oc=5) — EnergyNow.com · 2026-12-06 21:08
+- [Morgan Stanley Lowers Oil Price Forecasts After US-Iran Peace Deal](https://news.google.com/rss/articles/CBMipgFBVV95cUxPSVctRUFVM1l4Z3VNRnhLZVN0dV9KMENjZW1wWWo4eXJycklOLTdJSkJNSm9qbTB4WDB5OUFsaktnUDc0V2JheDl0eUZoZk43bVpCMjhSTEFJeXNpeWhlc1FhZnhvOXN3Q3B4R0ppbkM3ZmJreFpEbUd3Y3A3WmxTY2Jla1RzSXUwekdNV1l4bnlZOEw3bG85TUt2S08wRm9FNkNlajRR?oc=5) — EnergyNow.com · 2026-12-06 21:05
 
 ### Gold
-- [Gold Rate Today in India, 30 Nov 2026 - Live 18K, 22K & 24K Gold Prices](https://news.google.com/rss/articles/CBMiTEFVX3lxTE9oS1doakpSUWg2blRCZGtNeWp5UXFadUo5cVZtTzd5bzBsdHNnUHlsTG9KVEN5UGVMaENmNVNDSGxrVmVLaHgtYWRPeEE?oc=5) — Kotak Neo · 2026-11-30 08:58
-- [Gold (XAUUSD) Price Forecast: Rebound Faces $3,689.87 Test as Dollar Holds Firm](https://news.google.com/rss/articles/CBMiwwFBVV95cUxON0p3R2tjRkNEcl9UMjE5c3hiUk1nYkFVMEoyWjZsVTF1TUFsZkdFbGFsVjFBeTNFdXJ3YmtSakM4d0tZVGxnM1ZNTE5NM0ZGMU8ySmJmZnVCdGdDVFFZQkg3ZkEtVV80cEd1MG1WUFFTMFRKdFdPTVRhSjdtdkhwM0N6ZThpcEtsYkdRejU0TlBXTlhYTGFXTEcycW5MRkk2MFpSV2piR0xVbVYtZUV4NXExNmY3Q1hCUFIyTzhSUnExTUk?oc=5) — FXEmpire · 2026-11-30 08:40
-- [Gold Price Under Pressure as GLD ETF Outflows Climb Despite Improving Catalysts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUTZlajd6VlpCTjA3MWRONkRLazlaeVMwa1dsb1V4Q0Q1REc2b2ZTT1IwZ2RTUzdoQjBtMV8zY18tSy03V3pnT1BoTFZsV2JoenplMkdfUy0tSDU3YURES21CQ19ya2dZRlFzMkpCTUZ5RkVibDYycWROTHIzVE5JNENEUVY4a1MzNXFHRGlhbHlCcU5XYXM1Y250R3BuaVkzUXhGenJhX3QyanJjcmJtVU14bnhva0VoSjh4YjVnZFAyQQ?oc=5) — Benzinga · 2026-11-30 01:00
-- [Gold price prediction: Will it fall below ₹1 lakh per 10 grams in the next six months? Here's what experts say](https://news.google.com/rss/articles/CBMi7gFBVV95cUxNbDdKTnF6YTZtSFp3TXN3SkphZE9oZ1kzWmFqQjd6WXRpQmtJUGg5RTdwNk5IcjB1TWVvdHMzaDZYRDZEWWdGRHdOVGg2SjJzR0h6NTBOS0hERTNMbG42Njg3WE5XUWRaSzhlMERXUklHbVFHeE9WZmRqZHZjRzVzeXdjdFB4RVhId1p1X19EZ01zRW0tSmdTODVGM0R2R3BMelpSQ3N1UEpFSlNPdmJVMFZJS3oyQ3hwOGF2UDQ3U1pIcUZRS2kyZi03YlptME5BUnZ4MDZwT1NOcVFyVmtjVTdOYVdscGF0clIySVhn0gHzAUFVX3lxTFAxWlA0eTRsdTY2dFRDN013N3h0cXBJYkxRcXBGUHAxbWwxQmhRVklBUUwzb1BOdDF0NEpPUkU0Qk1tNWJBMU4zRFJIRy1RaXVMN1lnY0k1UUNHQXNYd0lOcXB6Q1o0NDkyRlowR0c3TTBHYl81MjFCdGl5Z3dmQlpJWHhhMzM0d2ZPaEo3VnBOaHZCX0FLSC04ZThOT3BrNjI1MTl6Z0MwcjljZTV5RHdJZkRlYkxRZ2FCdUYzX2lxdWVuLVdlaWlsbkNBOWlWUHNWSFJQQWUyaEdSaDZycVNCRW1IbEQ2TkpBc3pXMDlKR2Q3aw?oc=5) — Livemint · 2026-11-29 23:04
-- [Pakistan gold prices decline with global bullion rates](https://news.google.com/rss/articles/CBMilgFBVV95cUxQdC1mY2M4WldiYW0xVW0zY1J2cmNvZDFwQWNmdnp2ZS1ISXN1LThjSHh3YS1mQUNRS3liRlRONW5HaUhvUXZVUU4yclVpd1ZDZUhpRGFKQzRfYUg4YjJTOGFhNkFzODF6bjhMYTU0WHBoV3FVY0JFTHlQckRZbl9jYmJUay0xaXo2UkxyWERDcEk4TGVaN3c?oc=5) — Traders Union · 2026-11-29 19:26
+- [Gold (XAU/USD) Price Forecast: Bullish Reversal Opens Path Toward Recovery](https://news.google.com/rss/articles/CBMivwFBVV95cUxQWW81RDJveVJuYXk2UU5SZUphd2YweVpxLWVYdmg5Vjl4d3RGM3NiWlNlNE5WNVNmT0ljSXV1ZVcwNnY2WXd4MDNTRldrMnRTUlM4cWJqUi1JOVZIbEE4TzFOMENRbXJnLXItWm01VGhYSjd5UkZhNlBKMXZMYjVIT3ZwSzM0OEFmNE1aaU5TR0d5M2lXQThFY0huVzM2cnRkTF9pLWtKR0ZPeVFRX1FYSjNKMnl2RVdmUEFhMzdHSQ?oc=5) — FXEmpire · 2026-12-07 10:07
+- [Silver Price Forecast: Gold-to-Silver Ratio Backs Recovery Outlook](https://news.google.com/rss/articles/CBMitwFBVV95cUxNbUpYTVdfNWlrTDRPMUNoMldCcV9yZ2U2MWluMS1Od2k3WnBhcGk1b3lEeUVJbmtWVWpnMEM0Z3BQNThPb3RCTnB2TEdwQ2h3ek9zTGlFRUF3UXp3WHFuZkNhLTFTY3hZRlhIU0hOZURlYTF2dDBDZGJFWV9ldzdhd2RpTXZwcHBPNzBxa0JQaTlrV1RqTU10a3BNR2pnak5HOTlqckVOdzZEeUU5bWFkNnVFdDZOR0E?oc=5) — FXEmpire · 2026-12-07 08:29
+- [Gold Rate Today in India, 07 Dec 2026 - Live 18K, 22K & 24K Gold Prices](https://news.google.com/rss/articles/CBMiTEFVX3lxTE9oS1doakpSUWg2blRCZGtNeWp5UXFadUo5cVZtTzd5bzBsdHNnUHlsTG9KVEN5UGVMaENmNVNDSGxrVmVLaHgtYWRPeEE?oc=5) — Kotak Neo · 2026-12-07 08:12
+- [Gold Price Outlook: GLD Inflows Rise Ahead of CPI as Trump Urges Rate Cuts](https://news.google.com/rss/articles/CBMizgFBVV95cUxQU1VsSUlMZ0hEX0RRa1h4enBuYkVHcnRrU1Y2WmpjQk1hU2d5NjNJWDREMlNTRGZJQUF1OFdWMWlqdkxHaDd5N3ZJZ000ZV9xcDZReDZ6aFduTF93VTlwdzlpa3BrcGMyZExkVTM5LXBoM0czSlk4M1hjZGJpQzNfX3NSbDNYZFdVa0ZXbEh1bHVoZGhDR1RjdzRYVWFyV0NmZ2pPdTZGTzN6eUI4TGdXUjQ2ODM4Y2kwdDlyZm03bFV2dTdjTjdZenJOR1VzZw?oc=5) — Benzinga · 2026-12-07 04:30
+- [GOLD Price Outlook Ahead of Key US Macro Crypto Events](https://news.google.com/rss/articles/CBMijAFBVV95cUxNWlRDazNBNWRpdEV0dlpjTWl4OUlCZkEtVHg4QjdYY1BfZkNPd1ZCNHFzTFhnUFNORlJCRmFEUzl2SlpnQUdxaWV6WUlRbGVnWURCOFZWa3l0TVFqcXBhWGY3a25icUlJWGhaUnJxaThobmRvbldsYnZ2M3UxemRMUEVNblc5NWJZRWlMVg?oc=5) — CoinGape · 2026-12-07 02:50
 
 ### Fed/Rates
-- [Bitcoin Climbs Above $60,000 as Stocks Gain](https://news.google.com/rss/articles/CBMihwFBVV95cUxNa053cWtrblhqS3E4aENZRVk0dmRacjhqdkJHRXY4R2VuQXQ4WUZ5WFJXdFVyZ1dtWThjdFJ3NERpT29jRXE5NTFmS2tFVEtMQTdaX2FBOVgzcm15Y1VOTmxmZDFCUjR0TFluX3hMMmczS1dxa2xobUlOMUY3b0htdXlLZUs2Smc?oc=5) — Wisevoter · 2026-11-30 09:53
-- [Markets Face Fed Rate Hike Risks as Nvidia Testifies](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5hVEZBakNpYy12QnR5bzA4V2k3YVZVUERvMHM0dUI1cDdpUS1jalNXd25XaFlaajFwcEczVjBieFBFVUpzcjJGMGs1Uy1qVDU4RmgybUNHdnVPZnNkMWdHVg?oc=5) — cwibc.co.id · 2026-11-30 09:44
-- [The Fed Is All but Guaranteed to Hike Rates in December. Here's the Good News for Investors.](https://news.google.com/rss/articles/CBMioAFBVV95cUxNWHBZbzlzaFcyZVVBRVJ1cTB5eVlkbjd5c1l5dE4wZGRIUm5NWkgxdm1obGpRWVdUZzlMVnE2QnA4cDRBWERDQzBvbnVMRFBBZkhxZGxiSlF1OGpfTlh6VmgyQ0o0WE1GTjY1N01LdWkyZGtNd21nSHV2LVN0ZEFSeGVwSDFGSE9rMUFDMlRMU0JXbHpYYkY3NVB1VDlJOG5a?oc=5) — Yahoo Finance · 2026-11-30 05:05
-- [US Fed enters quiet period as policymakers see inflation broadening](https://news.google.com/rss/articles/CBMixwFBVV95cUxPdzlPUHF5bHAyM3ZnXzVlb2sxU1BmQzRpTmJ2TDVSM29zdll6VVpscFdWYkhXSXNKdmh3U0NSM3V1b0ZsVUpOZFo4U1FyMmtyTnpZeEtWZFJrUzQ2Ukc2d0xtZmZ1UlZPMURqTHRWMEdXMTRTZmczZ2cxOFA3NFRnNmhnYXFkMFNFYWhDMjRNSEdMdk9UWWdvX005bFhCbjVZX0NJX01taDUzc1BUa3JLcVhjbVo5TjVvMmF4M0ZuY1lhaGk0clhN?oc=5) — www.thenationalnews.com · 2026-11-30 01:27
-- [Federal Reserve Nears December Meeting With Rate Increase Almost Fully Priced](https://news.google.com/rss/articles/CBMitgFBVV95cUxNWWRrVUdGaWhDdGVXUVgtV0FJQl9aRi12QVkwYVFLN3ZYc05DMk9EYWR2VEZHei05bHJhcnVkRlVqbDhodXNxZV9yYlBFUnhTa1pnbU5sYVRqLUUtYUhKTEstRTZZS1poOUdIa1p3bU5jRTBhd01aMXQzMW85aVhjNC1XWEt6YjdrdEkyUGtSWXM5QWdGTFRpdkZOTlVGTTIwYWhsX2NKNEQwSlJ1OHRMbVgzQTU2UQ?oc=5) — kalkine.com · 2026-11-30 01:04
+- [Trump urges Federal Reserve to approve 'giant' interest-rate cut](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOWNZRURRVWo4QVJuV2lPMVhyelJSVG1zVUQxRkRXX1FNUUFSZEFLUXk5OHZSeGZYLTJScFVHaEZBTUk4cGx5MGdrZXp1WExQdG05OExMODdrMkllYjY0WVU5WUcxWXdjZU1Qd3g4T0dzVG1WZDZwUDFLUE5tRUFsUDBUSHFwVXBSclBTdFUyems4OHd1QS0zcmx6VXlmS2hpTTBvbHdKQ1Y2Z9IBrwFBVV95cUxPZndUM0dUNTV5dFpoNW83N1RhOVBQWTlJdzdWVXN3a3FOT1I1eHgzYXJLS2RaMElIRzUzYk1YS0c5U1RYbjRsRmlEaDlraUE5dktQMkV6RGZ4LVp0ODdRWnlzczRlcFQ5RmhRekFpVTlQbHJwamNfYy1aVVBydTh0V1hzT1VucTZ5djFCc0wxaWhuWk1LcXJhUEVjRm1lZWE2akItSGlZa0gwUHRPdmZJ?oc=5) — upi · 2026-12-07 10:15
+- [Dollar Strength Holds as Federal Reserve Interest Rate Decision Nears](https://news.google.com/rss/articles/CBMiggFBVV95cUxNcGZud2wzanNFelg2SFlVZEZJbTdCSUtRaHRHenQ0N3VuZ1lUNnNrbzVIQ0ZMWnZ3ZWNnMjN1aC1nQTA1V0JwRFV0MGlfbklOSWQzZVI1Nnphc1JhWnVQNzdIYjZYZlBpRkNaS2dzRUVjWFF4T01nU2M5U2JXV09PVkJ3?oc=5) — Global Banking & Finance Review · 2026-12-07 09:06
+- [Trump blames Fed for ‘dead’ housing market, demands immediate major rate cut](https://news.google.com/rss/articles/CBMijAFBVV95cUxOam9HSUlVNGozXzFDWEZINlN1MHVxYkw4cHdCcUJpaWVYOUFXaEpyQWtkT3RQeHNMMVRGUXNGdEM5dDBHZjVFd1k5Z1ZnakYwOFAzZGU3elJJODNfb0F0UGdGQ3dOdUk3eFlMSlIyVmZldUI1VmhkWVNMYUFHYk5lckVqRG85b0c2a1A1QtIBkgFBVV95cUxPNnZHRzBoRWpKbEdhaTJlMjh6U1JNUkpxY19YMEFLNGRidmUzVzFuUkxzRy02M01OMEFfNE1EbnpzNEVjYXAzQVdEV1pMakVfLUVDV0dhbEZ5Q1AzZ1JoR1NxZ0dlNERTQXhQbm5pX1Q4YU9pRmMzUGhjVGMxeVllT3RPeFJmXzV3MWFmNUlhSGkzUQ?oc=5) — The Hill · 2026-12-07 08:33
+- [Gold Steadies as Traders Assess Fed’s Appetite for Rate Hikes](https://news.google.com/rss/articles/CBMisgFBVV95cUxPZ0pDNmJrdVRNNlZUZTRNcGpzc2lKbHdpZmdjb3ZIWk51aEptdTZTNG5nT245UVk2a1BwOUNQMW5SUTI1WjBYelRVZ3NEYWMwYkx6WW8wZWhHNVhkR05Xd19RdXRXZmpYOHVvejhXclhoaTI5d0xhazM4Z3c3aTlOM2duQW5pMi1mbk5oNEF3UTJpWG5SbjllcmxEMHNWTnJwOUwtUGc0QnB0VTRQVTd3VzhB?oc=5) — Bloomberg · 2026-12-07 08:27
+- [Global investors await key Federal Reserve decision](https://news.google.com/rss/articles/CBMid0FVX3lxTE9ZME9yRGNtTVNfbU1oUFI5dG4xT2lzaHNyNUxIS2w1M2s1b2oyekVmXzVfRm9yUEVtOG85R1poZF9fcDM0dXl3SkRWbXBtcGY0Ml9HU2dyNTdBRWh0clBGU29PVzJmYjlDMTFheGJ3NzNKUVAwdHl3?oc=5) — Ticker News · 2026-12-07 08:13
 
 ### Treasury
-- [USD/CHF Climbs as Fed Rate-Hike Bets Lift Treasury Yields, Eyes Break Above 0.8400](https://news.google.com/rss/articles/CBMixgFBVV95cUxOTjBPYlJyektpU1VyN0NpdjVPeFNVc1NQYVFudjktcUh5d00xeUdEdDJyR3k3T3k0U0xxLXhNbldNS2hreXRBcEVJVmhhU1J0a3N0TDV2T3ZiSk55cXVJUjhGMG14TjhTVlZGY2ZCT3FrcnVkZ1g1SmJfZHJ5aXRYaFRxZEotaElrcDNFeGJJbDBfVzVQLTk4UnR1OEtscVJiV1dMNjVQY3lqV1N4V2IxOC1xRFpUYmlzNWNoaTZndGpIT0djUEE?oc=5) — VT Markets · 2026-11-29 20:59
-- [Gold and Silver Rebound as Miners Lead Rally Despite Firm Dollar and Rising Treasury Yields](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQaGpCRE1xUkllQVlpR3hPLW1EZ050NGN2elBVTGJXSVJOZlYzODNtaW95aWlFZXZCNlRKQ2NsRlZGOEpUV0xTTUJCZVV0T0szVVlYWENKNXVDOUI0VmZWaGtPWFpTNHEyc0Q4cng1bTFfVkN5R0kwemV2LU1RNFBuV1IyRy1XVFdEVUw1VGdaSUxlT0dNemJPT2RSM3NYcmNwMG1nWS0wQ3B4X0xHZFdlYXRKRmFqb19zREhDSzl1MFdBNGtOcC15bFF6TDFQbkF3Y0NB?oc=5) — VT Markets · 2026-11-29 20:59
-- [Gold and silver prices register weekly gains as US Treasury yields fall](https://news.google.com/rss/articles/CBMingFBVV95cUxQTHpJZjBSRUxsaUlXZHVEakFHRk5sSFI1SWo3UDJFTXpYbUU4UHZqSnJ3ZWZHblM0ZHF1TzVic3NnbzQ4UzBnOXQyeWNqdFM2SENtUTBHa1pwQ3Z0VVZ1WUtuWHF1b01mNFdEUkU3S0ctcnBWUHItd2pEcl9yWFlsR2EzYlBCY0V6Unp4c3B4U2hjb0ZHUFFzWWMwNkp2dw?oc=5) — News On AIR · 2026-11-29 16:29
-- [Treasury Yields Rise After Huang Returns as Nvidia CEO; European Bond Yields Slip](https://news.google.com/rss/articles/CBMirgFBVV95cUxOZ01XVnNSdmRPYmYxOWNxejJQZ3Zsa3Ywa21rWWNDSi0ydnk5N0RjZ1BNQS1BRnNuSlZDcXpkUkZ4QkQ0V25rLUQ1MjRMa2hsRWlOQy1HOVRadlBZcG5TT3NIZ0duRDJvb0JGVHc4ZFE4dlVQSDBQcDhuMTFsdkRuRGQ4djl3bDE4c3lpMjEzU0dZWHo1dlNRTWo5LThIMHZtVk9iVjhoWGR1azJKUEE?oc=5) — WSJ · 2026-11-29 14:50
-- [EUR/USD Slips as Rising Treasury Yields Lift Dollar Ahead of Key US and Eurozone Data](https://news.google.com/rss/articles/CBMizwFBVV95cUxOS19BYjNPeUpxTUM0dWRyMUhpOGYwekpNZWRmQnVOMHh0amZVcFpTMnFRMDBCMlhQZkNuS1BkeHlLZW1hRTVXMXJhZEsxaEx0MlVLeW9zMHAtNDNUSW9ZMlBHa2JUTk1tNVl0X24xdmk5aFZ0YU9EUk1ZR0lJd1kxUDRIV2M1cDJFNHNEbGVmZmhqeFJoam5LaG9mRVdKYUgwZjJwVkI5RW84MHFFWlFod3VQbTUtdk1OeVZ5VXkyRGJpSVhQTFhyODczc2Z2eHc?oc=5) — VT Markets · 2026-11-29 04:46
+- [INDIA BONDS-India bonds seen rising as Treasury yields dip on weak US data](https://news.google.com/rss/articles/CBMixgFBVV95cUxNb2FwSlZMLUZGQWxNalNaN0ZTUzg5cjVNZUJ1MDZhbmNSY09qY3R3eVI1UGp4UFpTd0s5bFpFaHZLTWp6dnFwN3paOVdDamIwWG84MXlJY1N6Y1FoZ3A5aS1KamNPb2lpVGpEMXpoRzd4ZlZvaGFhMjJZZjZPQ2dVYU8tdjZxenBBNE55M2ZCQUV5SjZXZFdsb3hrVnF0ZENlWUVpdWtibjVWNzJ6dkI1X3RQeU94dEkyMWRZVUV6aXA4al91dXc?oc=5) — marketscreener.com · 2026-12-07 10:31
+- [Hubbis Macro Corner: Asia’s Chip Boom, Higher Treasury Yields and the Case for AI Adopters](https://news.google.com/rss/articles/CBMitwFBVV95cUxNcEpuQXRHRGhmWE5IVnZJMHA1ZU41TW4wSFFSYXpBZDd5cUxPaDhGTXhaMVVSOUJIdnd0cmxPVjVoYk9HVU1obkVFc3NMYXBFUVpuVklFQWRRd3F2a2lXWEFGNDlHZmhXQk9BSXVMajU1Z0tjem1HT2l5aVpraEtjdEV0UVlWN20yakh4Q3F6UW1BZlVjXzVTOFRCNHkxRkZlSHB3bUN1MXNyU25yZkRzZnB3d1p4eVk?oc=5) — Hubbis · 2026-12-07 05:47
+- [Virtus Silvant Mid-Cap Growth Fund Q3 2026 Commentary](https://news.google.com/rss/articles/CBMimgFBVV95cUxNSUxDRXhNeXJZSWIyVDlzV3VINURJaFgtOExudVdDdWI0UWYtXy1WYU94eWpzV1F1TU9kc3p3T0E4WDg1TkxmZS1kQmhfUDdFZ0dydjhvOW9YcjJVS3J4Sm56S0ZoVDlROGVkOGJTV2RvUnVfNi1sR0ZYRE1rTi1NcjVzelNTd1JWQWUyVXRCOWdEcGRWaUE1c3BR?oc=5) — Seeking Alpha · 2026-12-07 02:52
+- [Treasury, Eurozone Bond Yields Rise](https://news.google.com/rss/articles/CBMirAFBVV95cUxOby1pbWxYT3lPeVBsNGVsUFNBVFNxWURxZWxKOVduVEpPODdES1pDdkhxU1F4ZHdidlpEVnBfSC1pbk5TNTBDMnkzMTg3VTY0Q093S2JmYkpncFNhYURzbkZoWHdmdEhkcWktYi1HVFhkNVFUNEY3VEJiMm05SFRsLXNwRXdjQlhuV1lVaVlOWHRLTG5pdEpvOVQwWFhLQ0p1eVViakFIMm9xZlpx?oc=5) — WSJ · 2026-12-06 21:55
+- [Real yields continue a relentless climb higher – Treasury Inflation-Protected Securities](https://news.google.com/rss/articles/CBMihwFBVV95cUxPd2xXNGpLc0hZcHZsSW5PWlpNdUxYWUhpZlN1LUtla0xoLUpRdnlBQ0NQOTFmVW53OVJvaW94NGY2bnJaellxclhTWnhjc3JmRm1qemlhZXpwcUJRX2ZDd3VubG5veXFhQmJpdUpzNWdRZTRqbHFaWmtGQm1hcndrTFU0THZLTFk?oc=5) — https://tipswatch.com/ · 2026-12-06 21:00
 
 ### Inflation
-- [The Week Ahead: Producer Price Index and Jensen Huang testimony in focus](https://news.google.com/rss/articles/CBMiUEFVX3lxTE81V3BwcmdLSGJZYUFXdFJlYTc3bkpyYlBsQ0VrXzN4aUpuTjAtRmZUUEtXZDJxS2prQ3M3NExZODA5T1RxUEo1cmFNTEpuODVH?oc=5) — The Edge Malaysia · 2026-11-30 09:42
-- [Ueda: Consumer prices set to continue increasing](https://news.google.com/rss/articles/CBMimAFBVV95cUxObTdXZWxxWXhNcGNaYXpzNndFSVhLeWR0cDlNeGFnZm5rVUJqejNrdVlweG9kbWMxRWtaajEwc0Q0ZXRKVlhzTVZlc2Z6WnA5YjlIeHZfaXVNdzNGdS0yVUVXa2xsSnN6SFNYVnhVVVkzUEM2cTB1NWNJZlhHSzU5MnBLMmpiNWZ4ZndpbXBSS3NzWlpsVlI0cQ?oc=5) — Breakingthenews.net · 2026-11-30 09:10
-- [Inflation expected to edge higher in 2027](https://news.google.com/rss/articles/CBMipAFBVV95cUxQTWlrRjIweS0tOFJxd1RMM2xLYlZPQXU2blhNZl9YcmJSei1TMkl5QTByeHd0SVJ0OVpGd3p0eFJQXzQ0Tl9RUTFMckgtSENSZjViSWZ0eEFSdEQzZXJEMHVxdmtIX0FKbWZrRWJRQnNaejNIZDFsZzZtZ0RKSnlWUjFlVFpCQ1M5LTk4MDRaeDBRdHp1NWhmZmJlSzRGU2NFMURoVQ?oc=5) — The Star · 2026-11-30 08:15
-- [NZ one-year business inflation expectations rise to 3.06%](https://news.google.com/rss/articles/CBMinAFBVV95cUxQYU1UbV94QnJPQ2xTaG1RRmI4OFpfQ1B3b2hrSGJNeU0yLVUzZ2k0NXVNZmg5Y0E3MkdfbzF3T3lFRFhtSXlCTnNPandXWl9rWXVNUmZnLXZVa0R1RVlKQ1pOMDV1SFJWZVZodVFXRVAxakdJMWtUeVBueDV2UE1ueEh2NXgwZzZlZEE0clA0dEtKbm1YZV9URDd3U3c?oc=5) — JournalArta · 2026-11-30 07:58
-- [Media distortions about inflation surge to a new record high](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUUd5Rkx0ZjkwMDc0TTlxLXJsTG1Ka24tTXpveE4yb2FpMzNsVkZGeWRtdVppUlBOY3p6ZTZDUXMzemNENEd1RjR3TXpxUng3QlF1c2F1eVE0eWpoY3NTd2NwSWpVdDNQRUMwNW1tcG40S0lzd0pWREJjeTJGWkNNbVNGdms3VDdDdjdRRm1FYzJiTEZqakxORnp1bnNmZ0t4UXh1NVhDWGpZb3N2VzdUaU5IU3BBNUpPYWR0Y3NzQXd2T3c?oc=5) — Independent Australia · 2026-11-30 05:09
+- [Malaysia’s CPI Forecast to Stay Lower at 1.8% in 2026, 1.6% in 2027](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWGNkSTdkeVNwT0NPZ3lhMjUxSDh2MWQya0R2WWI5N2dfanZNZ25yZFV4ZTZBU01CYnM0VjlZOHg3aHgyM1Rfb1lreVBEMGNIaDFMNVBoaHBUMEQxYUVFSUJXOXRITUJkTkNQOG5EUHNPaG5KTkM2YXZlU0U0V1ZxenJBUW9wYWR4?oc=5) — SME & Entrepreneurship Magazine · 2026-12-07 10:00
+- [Retail Inflation Rises to 6.09 percent in October, Food Inflation at 8.94 percent: Goverment Data | DD News](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOVllnYlVsX1lVQkxGNXdyTmtfX3owTWVvQmdpcFR0cmw0ZnE1LTlGb3RkTzNZSzFKOXBPMElBNXlLemdzRnZEVW9PT01HeWlLemVxdTE5Wmx4a2ZsMjlxVUE1dFdmWGI4WVlYdy1zbWNYY0FKcmYxX2FHcWQ4dkl3SVU3aE96REtUSUlvWmFiV2lxUnJTRkdKMFk5NzZlZWdHQVdtWkVPNzA4d3NyZXNDb1BvNlFhR1RUbUdLaWs5cjRUcGZYdEtMcDZPTnlpXy03cmotNlp5akVCV3lZV3I4?oc=5) — DD News · 2026-12-07 00:42
+- [Consumer Price Index: What It Measures and How the Basket Is Built](https://news.google.com/rss/articles/CBMihwFBVV95cUxNQ1NtZ0lfRUtWU1o3Qk1QVnVlQTVuYjJ6UVpwSWkxWFBHZmtOSGxERC0yekZGMWNpNXVMY252RzdzdDgteTlIei00QzRnV25WQ2tISHN0VUVtV3pFV09CQmUwQ1JDbFRZa0ZRc0xCbHV3SGlNZ2dUbi1aVlZKUlBIdVo4Nk9ySmc?oc=5) — JournalArta · 2026-12-06 23:38
+- [Bitcoin at a Turning Point?Fed Decision, CPI & Major Crypto Even for BINANCE:BTCUSDT by forexcitypro_leemeenal](https://news.google.com/rss/articles/CBMiswFBVV95cUxOZnp2UXRJM1hVYm1XeWJrUS11QmtwbDhOMjY3S3lZc3NDR3RCWlZuM2RORTI1Rmc2Zm56Y3VvdnFrcE4tQ1FlenB1Z0JNcW5SNnZENklNdFZBT2VfNGFZeHpkcTRuc0dTNTNaeTNPd0lhWHhpS0wxcGlaZTY3YWh1aTlGRHNuYjE4TjkzSDhHYmo3WmMwdG9ZckpWRUgtZmZDak5qQ3F0TFVKSjk1MmFmcDlTZw?oc=5) — TradingView · 2026-12-06 23:32
+- [November CPI Preview: Inflation Temporarily Cooling, Pressures Remain High](https://news.google.com/rss/articles/CBMiswFBVV95cUxPNTdmcGQyQ2oxdTdnbVBtN0VMZEcxWHFVd3F6TFNOVHgyZ1psOUUyYUhXdHlHdWxWV2owSFBfNzFGazRtTmlCQ0c5Vk90YTNVTTJqalcySkczM2JJbjdZdnJEekRBeVBkNkk2X29aZ3NIRmxBcHlVbXlTZjdtRFU3aXJNLVEyem9LMUR4YTJrSE1YZWtBREczUUpuYS1YMHlDVG1zNlk3NUtNTjZVVjE1LXhIWQ?oc=5) — Seeking Alpha · 2026-12-06 21:00
 
 ### China
-- [China factory activity contracts again as weak demand pressures manufacturers](https://news.google.com/rss/articles/CBMingFBVV95cUxPeXRoR2NIUTZfZWs2SkNJcHNETm1aVFVGV09CR2RIRi1NWXhuUnEyeXVsOW15RXp2Ul9yR3FqVFlQcHVod1ExV0NiMmIxb3pxNDA5UVFUS25YQTIxbE45YVR1a0hzX040a1pBc0VDamMtbDNpdG9aTnBScHhnbGJ6Y1oybklHVEpUTUd0ZDF2MEtrbVRHT1ZaZkRZNnlsUQ?oc=5) — Traders Union · 2026-11-30 09:54
-- [China’s manufacturing activity contracted for a second consecutive month in November — CNBC](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeG1Ud3I5a1Q3UlJWakFYLXFFLVRaREU0dHlhRHVQUjlTZzFzS1pkWGZlYnFQLVpCd3ZLZzJybWV4Q0xHdzRuTGZnRGV4Yi1mSWc3NkJmd2VPLThCU1lENm50WVJnZEtZMk9aSkxxSlh0cWpzVzNYaF9zNE1qSTlGN2NDUlY2dGJWVlp6N042X3QyXzAyMy1vOXpobFMwWUxTVFZBMFk2UWF6cGpsYVZJcFQ0RURVNWhG?oc=5) — UA.NEWS · 2026-11-30 09:47
-- [China’s Factory Activity Stays in Contraction for Second Month](https://news.google.com/rss/articles/CBMiWkFVX3lxTE11eFowc1RVcUJPQ3lqUjZUbWd5MDJReXlET0xoWm1XVDN0VlR4UVpGM090WHB1d1NmdHFSUmZpR0RsMHVkSFByNzZuLTVkVldFVXNHVjZUczNwUQ?oc=5) — www.tokenpost.com · 2026-11-30 09:45
-- [China's factory activity expectedly contracts for a second month in November](https://news.google.com/rss/articles/CBMicEFVX3lxTFBITG5HSzZWQ3JoQWRJZGVRRHVBRE5XNTRJbk5YZW1qR0lGZU91UVlORTlBYjYtb2FSUFZ1OHYyM2FBRHNXOVN1R09NN1N3OFBLR3RjblJCWHdweFVJYkJVbndpdHlWdWF6U0h0NmV2bmnSAXZBVV95cUxON0g2NkVDUERYWWh4a1ZtQjRUYjF5OGlfMHlmdGVHVmtLMDhyekJVT2JmbnNObUF2ZVJVMFNOamF6SGlWQjNJNjdkcEtXQm54NVdnV0d0TEVVd3RrVlpHY2lYVi1oMnA1WE5uNHQyYWtRcmdGVkNR?oc=5) — CNBC · 2026-11-30 09:39
-- [China’s Factory Activity Extends Decline as Economic Woes Mount](https://news.google.com/rss/articles/CBMitAFBVV95cUxQclBJTnBRd3hfd1lVYUMwczRJaGpSVFIzWUVoeUd1UEUxMEVrLWZURVF3TUk2cTByUXRoNzlONUV2UTB6V05xSDRXbC1YUE5NVkRtcFNpUVdhbDlyc0h2ZElwcV9OOEJpa0RORkd4SXJWdGZ0QjlDT2UxQWlKVVlWVi1HYnU5R01tMHVwNGVxZTY4N05pSXZIVGN1NDdjelBPSkY0cFpqdDVmc2FyYS1VeHI4dTQ?oc=5) — Bloomberg.com · 2026-11-30 09:34
+- [China's Economic Naysayers Will Ultimately Be Proven Wrong](https://news.google.com/rss/articles/CBMijwFBVV95cUxPR19mODdxdno3R0hTUDl0bkZxYmo3S1NpZnVrVFRtUWt5U0V3TXlBb0RubUpvcmVzQk9fQ2VmRk1RV3ZKZU1qNWdmekV6RGVWekNid3ZxRGplYkh0Y3VWRzREXzhJWFZiUDN6alV2N0wxUC1EYWJXalhVTEI4WldRTmVZU2w3OURGb1FWb2JpNA?oc=5) — Alwihda Info · 2026-12-07 07:40
+- [China A50 bounces with CPI, Alibaba earnings in focus](https://news.google.com/rss/articles/CBMioAFBVV95cUxOUFozUU50cmlqSzg4bEtBMzNlUTFMWjJhV2ZUTUtBTG56T2tGMlhrOXZwUGtNZ2VUX1pLTk9OY1h4amRZaGpqNzg5SlRzeTE3TENiVEo2NGRfVlctRnJCUDF3U0hnb2dfVzRyUDhxY19GWVVPOW8xZzZpRWQwcEZVaHdnMDZvSWlRXzhSVHBQaVNaaDg2Q05qaElXWkttZXhP?oc=5) — FOREX.com · 2026-12-05 09:49
+- [China A50 bounces with CPI, Alibaba earnings in focus](https://news.google.com/rss/articles/CBMipAFBVV95cUxQbXBqS05xWGNlbjNXRHZKazl1WkQ4clhLR0lWM2xTZTgtWHlmZTktZFFvaWZWZzZJV3R3elVCd2c0UXFDbVRVblZ0dVo0bl80Snp3elRheVcwZ1k4Y0FoM0JBeUpuSk1YcXdTYkZ2YnhPaUZWandDMDZfZlB3WWRrTGI2MEw5cmpaUFZsLWMyY2VHMzBMak1fQ3c0MERGVHRFc0FacA?oc=5) — FOREX.com · 2026-12-05 06:37
+- [chinas horrid start to q3 1856122015](https://news.google.com/rss/articles/CBMihwFBVV95cUxOZ3ZZRVdOSVhBdHg1UlRHSjlSS3l3TUdqMTZuSTBpQWFfcmhKR0ZIbzJQVWRBaWt6aTMzWTlzYmhYTkFqdE9zNC1VN1ZOODJjOGhjdzRRdGhDVTFhWHNHZW8ydThGa1JrNV92QUtxVzJqX29pLTdGQV9qYTBmLXp0ZWN2US1zRXM?oc=5) — FOREX.com · 2026-12-05 05:18
+- [China Tries to Build a Floor Under Its Sliding Stock Market](https://news.google.com/rss/articles/CBMiswFBVV95cUxPRFh1NFJKc1FHdlJRNFdlcnJiX2dkMGpqd1BjMllpZC1oTmhScmtYelVZZFMyck5hZktteHM3VE5hYkFGaHdsYjRMNE45N1Y4SGlIc0NkUGdFc19sWW12ODVTNEZkM2lqNlRQRy03bkxrZUhzMlQ2M0tKTXh5YlJkcHVncWdPTm9xdWc1TloxTTFPdi0wYTRob1VaaVY5OTctODMtemRrSWlFN3BCM1R3M3I0SQ?oc=5) — Bloomberg.com · 2026-12-05 00:33
 
 ## 3. Google Trends · US
 
-- **cruz azul** · 2000+ · Sportsgambler（非宏观，仅作背景）
-- **klint kubiak** · 2000+ · Sports Illustrated（非宏观，仅作背景）
-- **shane bieber** · 500+ · MLB.com（非宏观，仅作背景）
-- **brandon lowe** · 200+ · Twins Daily（非宏观，仅作背景）
-- **mendoza** · 2000+ · El Editor Mendoza（非宏观，仅作背景）
+- **chris boswell** · 5000+ · Steelers.com（非宏观，仅作背景）
+- **germie bernard** · 1000+ · Steelers Depot（非宏观，仅作背景）
+- **hurleman steelers** · 2000+ · Yahoo Sports（非宏观，仅作背景）
+- **servicio de control de inmigración y aduanas** · 2000+ · Univision（非宏观，仅作背景）
+- **jonathan kuminga** · 1000+ · ESPN（非宏观，仅作背景）
 
 ## 4. EIA 最新
 
-- [Global electricity generation more than doubled from 2000 to 2025](https://www.eia.gov/todayinenergy/detail.php?id=68525) — Today in Energy · 2026-11-27 22:00
-- [Almost 60% of primary energy used for electricity is lost to conversion and transmission](https://www.eia.gov/todayinenergy/detail.php?id=68504) — Today in Energy · 2026-11-25 22:00
-- [How does EIA compare different types of energy?](https://www.eia.gov/todayinenergy/detail.php?id=68504) — Today in Energy · 2026-11-24 22:00
+- [Natural gas generation set summer record as renewables gained market share](https://www.eia.gov/todayinenergy/detail.php?id=68564) — Today in Energy · 2026-12-03 22:00
+- [Nevada relies on neighboring states for its transport fuels](https://www.eia.gov/todayinenergy/detail.php?id=68546) — Today in Energy · 2026-12-02 22:00
+- [Hawaii imports fuel to supplement its lone oil refinery](https://www.eia.gov/todayinenergy/detail.php?id=68545) — Today in Energy · 2026-12-01 22:00
+- [California is a large and changing fuel market](https://www.eia.gov/todayinenergy/detail.php?id=68544) — Today in Energy · 2026-11-30 22:00
 
 ## 5. LinkedIn 热点交叉
 
@@ -92,49 +94,48 @@
 ### P0 · FOMC 前夜：这次“暂停”比“加息”更难交易
 - **钩子**：市场在赌 10 月暂停、12 月重启；真正的变量是发布会和点阵图。
 - **结构**：预注册 scorecard：3 个鹰派信号 vs 3 个鸽派信号 + 二选一
-- **证据**：Bitcoin Climbs Above $60,000 as Stocks Gain；Markets Face Fed Rate Hike Risks as Nvidia Testifies；长端收益率 24 年新高；热通胀未退（CPI 3.7%）
+- **证据**：Trump urges Federal Reserve to approve 'giant' interest-rate cut；Dollar Strength Holds as Federal Reserve Interest Rate Decision Nears；长端收益率 24 年新高；热通胀未退（CPI 3.7%）
 - **CTA**：暂停 = 鸽，还是“暂停但保留 12 月” = 鹰？
 - **为什么**：FOMC 记分卡有差异化，但过去互动偏低；这次必须给一个可投票的问题。
 
 ### P1 · EIA 库存周：柴油、裂解、Brent–WTI，哪个先动？
 - **钩子**：原油库存是头条，柴油和价差才是信号。
 - **结构**：一个对象，四种价格（WTI/Brent/柴油/黄金）
-- **证据**：Azerbaijan's Oil Decline Is Changing Europe's Favourite Barrel；Why unrest in the Strait of Hormuz is leading to rising oil and gasoline prices；自己的 Brent–WTI 帖：773 曝光 / 87 触达
+- **证据**：How the Iran War Is Permanently Reshaping Global Energy Markets；Global Oil Price Retreats After Hitting 4-Year High on Concern of US-Iran War Escalation；自己的 Brent–WTI 帖：773 曝光 / 87 触达
 - **CTA**：如果库存下降但柴油裂解不涨，是需求还是补库？
 - **为什么**：Energy/Oil 平均曝光最高（794），但互动率只有 0.13%；用“四种价格”结构补互动。
 
 ### P1 · Hormuz 正常化 vs $150 尾部：油价的两种世界
 - **钩子**：Citi 说 $150，JPM 说出口已恢复——同一个海峡，两个叙事。
 - **结构**：两种情景 + 一个被低估的变量（柴油/价差）
-- **证据**：Azerbaijan's Oil Decline Is Changing Europe's Favourite Barrel；Why unrest in the Strait of Hormuz is leading to rising oil and gasoline prices；J.P. Morgan：Hormuz 出口接近恢复（397 互动）
+- **证据**：How the Iran War Is Permanently Reshaping Global Energy Markets；Global Oil Price Retreats After Hitting 4-Year High on Concern of US-Iran War Escalation；J.P. Morgan：Hormuz 出口接近恢复（397 互动）
 - **CTA**：你交易正常化，还是尾部？
 - **为什么**：Oil 是本周 Google News 最热话题；也是你曝光最强的类型。
 
 ### P1 · Gold +64% 之后：GOR 现在告诉你什么
 - **钩子**：WEF 的 +64% 是过去；GOR 0.00 是现在。
 - **结构**：一个数字 + 三条反例 + 二选一
-- **证据**：WEF：Gold +64%（715 互动）；Gold Rate Today in India, 30 Nov 2026 - Live 18K, 22K & 24K Gold Prices；GOR(WTI) 0.00；合同完成度 0.0%
+- **证据**：WEF：Gold +64%（715 互动）；Gold (XAU/USD) Price Forecast: Bullish Reversal Opens Path Toward Recovery；GOR(WTI) 0.00；合同完成度 0.0%
 - **CTA**：金价再涨 20%，油要涨多少才能让 GOR 回到 30？
 - **为什么**：Gold/GOR 是 LinkedIn 互动最高的主题；WEF 已经把钩子做热。
 
 ### P2 · 24 年新高收益率：谁先撑不住？
 - **钩子**：收益率新高不是“机会”，是一个压力测试。
 - **结构**：机制图：利率 → 美元 → 黄金/油；三个受害者
-- **证据**：USD/CHF Climbs as Fed Rate-Hike Bets Lift Treasury Yields, Eyes Break Above 0.8400；Gold and Silver Rebound as Miners Lead Rally Despite Firm Dollar and Rising Treasury Yields；CPI 3.7%；热通胀 + AI 交易裂缝
+- **证据**：INDIA BONDS-India bonds seen rising as Treasury yields dip on weak US data；Hubbis Macro Corner: Asia’s Chip Boom, Higher Treasury Yields and the Case for AI Adopters；CPI 3.7%；热通胀 + AI 交易裂缝
 - **CTA**：先崩的是估值、信用，还是美元？
 - **为什么**：Treasury 题材曝光不低，但“机会”角度互动弱；换成“谁先撑不住”。
 
 ### P2 · 中国刺激迟到：用美国利率看，而不是用中国情绪看
 - **钩子**：IMF 喊刺激、信贷收缩、增长低于 4.5%——但交易在美元和长端。
 - **结构**：二阶思维：中国 → 商品 → 美元/利率
-- **证据**：China factory activity contracts again as weak demand pressures manufacturers；China’s manufacturing activity contracted for a second consecutive month in November — CNBC；China/Currency 历史：0 互动、0 涨粉
+- **证据**：China's Economic Naysayers Will Ultimately Be Proven Wrong；China A50 bounces with CPI, Alibaba earnings in focus；China/Currency 历史：0 互动、0 涨粉
 - **CTA**：中国刺激会先推高铜/油，还是先压美元？
 - **为什么**：China/Currency 是你最弱的类型；必须换框架，不要单写中国。
 
 ## 7. 本周选题建议
 
 - 通胀数据周：做一张“预期 vs 前值 vs 资产反应”卡片；从 GOR/黄金或长端利率切入。
-- 就业数据：用“强/弱就业 → 利率 → 美元 → 金/油”的链条，而不是只报数字。
 - FOMC：预注册 scorecard；用二选一问题（鹰/鸽、点阵图/发布会）引导评论。
 - EIA 库存周：结合柴油裂解、Brent–WTI 价差与 Borrowed Oil 叙事。
 - Google News 热度集中在 **Oil**；用你的框架给反例/二阶影响，不要复述标题。
