@@ -564,27 +564,63 @@ def save_gor_json(data, gor):
 
 
 def save_capital_flows_json(data):
-    """保存capital_flows_latest.json —— FRED实时数据驱动"""
+    """保存capital_flows_latest.json —— FRED实时数据驱动
+
+    Preserve manual/aux fields from the existing file so a pipeline refresh
+    does not wipe out fields that FRED does not provide (2Y/5Y, HY/CCC,
+    ECB/BOJ/PBOC, SPR, notes, etc.). Stale hardcoded text is no longer written.
+    """
     today = datetime.date.today().strftime('%Y-%m-%d')
+    cf_path = BASE_DIR / "capital_flows_latest.json"
+    prev = {}
+    try:
+        if cf_path.exists():
+            prev = json.load(open(cf_path, encoding='utf-8'))
+    except Exception:
+        prev = {}
+
+    prev_bonds = prev.get('bonds') or {}
+    prev_macro = prev.get('macro_fred') or {}
+    prev_cb = prev.get('central_banks') or {}
+    prev_fed = prev_cb.get('fed') or {}
+
     dxy_val = data.get('dxy')
     vix_val = data.get('vix')
     fed_bs = data.get('fed_balance')
     m2_val = data.get('m2')
     fed_rate = data.get('fed_rate')
     us30y = data.get('us30y')
+    us10y = data.get('us10y')
 
-    # Fed trend determination
+    # FRED cross-checks / new fields (fall back to the existing file)
+    us2y = fred_get('DGS2')
+    us5y = fred_get('DGS5')
+    t10y2y = fred_get('T10Y2Y')
+    hy = fred_get('BAMLH0A0HYM2')
+    ccc = fred_get('BAMLH0A3HYC')
+
+    # Fed trend: compare with the previous file instead of a hardcoded rule
+    prev_bs = prev_macro.get('fed_balance_trillion')
     if fed_bs:
-        fed_bs_str = f"${fed_bs:.1f}万亿"
-        fed_trend = "QT收缩中" if fed_bs < 7.5 else "扩表中"
+        fed_bs_str = f"${fed_bs:.2f}万亿"
+        if isinstance(prev_bs, (int, float)):
+            delta_b = (fed_bs - prev_bs) * 1000
+            if delta_b > 5:
+                fed_trend = f"QT停滞/小幅回升（较上次 +${delta_b:.0f}B）"
+            elif delta_b < -5:
+                fed_trend = f"QT收缩中（较上次 −${abs(delta_b):.0f}B）"
+            else:
+                fed_trend = "QT平稳（资产负债表基本不变）"
+        else:
+            fed_trend = "QT停滞" if fed_bs < 7.5 else "扩表中"
     else:
-        fed_bs_str = "$7.3万亿（估算）"
-        fed_trend = "QT收缩中·Warsh鹰派"
+        fed_bs_str = prev_fed.get('balance_sheet', "$6.8万亿（沿用）")
+        fed_trend = prev_fed.get('trend', "待更新")
 
     if fed_rate:
         fed_rate_str = f"{fed_rate:.2f}%"
     else:
-        fed_rate_str = "3.50-3.75%"
+        fed_rate_str = prev_fed.get('rate', "待更新")
 
     # DXY signal
     if dxy_val and dxy_val > 101:
@@ -592,72 +628,111 @@ def save_capital_flows_json(data):
     elif dxy_val and dxy_val > 99:
         dxy_signal = f"DXY={dxy_val:.1f}>99=向心坍缩区间"
     else:
-        dxy_signal = f"DXY={dxy_val:.1f}" if dxy_val else "N/A"
+        dxy_signal = f"DXY={dxy_val:.1f}" if dxy_val else prev.get('currency_flows', {}).get('dxy_signal', "N/A")
 
-    # Yield curve: 30Y-10Y
-    if us30y and data.get('us10y'):
-        spread = round(us30y - data['us10y'], 2)
-        yc_status = "陡峭化" if spread > 0 else "倒挂"
+    # Yield curve: 30Y-10Y and 10Y-2Y
+    spread = round(us30y - us10y, 2) if (us30y and us10y) else prev_bonds.get('spread_30y_10y')
+    if t10y2y is not None:
+        spread_2s10s = round(t10y2y, 2)
+    elif us2y is not None and us10y is not None:
+        spread_2s10s = round(us10y - us2y, 2)
     else:
-        spread = None
-        yc_status = "陡峭化预警"
+        spread_2s10s = prev_bonds.get('spread_10y_2y')
+    parts = []
+    if spread_2s10s is not None:
+        parts.append(f"2s10s {spread_2s10s * 100:.0f}bp")
+    if spread is not None:
+        parts.append(f"30s10s {spread * 100:.0f}bp")
+    if spread_2s10s is not None and spread_2s10s < 0.25:
+        yc_label = "平坦化"
+    elif spread is not None and spread > 0:
+        yc_label = "陡峭化"
+    else:
+        yc_label = "倒挂"
+    yc_status = yc_label + ("（" + "；".join(parts) + "）" if parts else "")
 
     # FX + net interest (for live charts)
     net_int = fred_get('A091RC1Q027SBEA')
+    fx_prev = prev.get('fx_rates') or {}
     fx_rates = {
-        "usdjpy": fred_get('DEXJPUS'),
-        "usdkrw": fred_get('DEXKOUS'),
-        "usdcnh": fred_get('DEXCHUS'),
-        "usdeur": fred_get('DEXUSEU'),
+        "usdjpy": fred_get('DEXJPUS') or fx_prev.get('usdjpy'),
+        "usdkrw": fred_get('DEXKOUS') or fx_prev.get('usdkrw'),
+        "usdcnh": fred_get('DEXCHUS') or fx_prev.get('usdcnh'),
+        "usdeur": fred_get('DEXUSEU') or fx_prev.get('usdeur'),
     }
 
-    # Capital flow direction
-    direction = "向心坍缩" if (dxy_val and dxy_val > 99) else ("离心扩散" if (dxy_val and dxy_val < 98) else "中性")
-    speed = "加速中" if (vix_val and vix_val > 20) else ("恐慌" if (vix_val and vix_val > 25) else "放缓")
+    # Seesaw
+    credit_txt = (f"HY {hy * 100:.0f}bp / CCC {ccc * 100:,.0f}bp：未破 400/1,500"
+                  if (hy and ccc) else prev_bonds.get('seesaw', {}).get('credit_spread_warning', "正常"))
+    seesaw = {
+        "treasury_vs_stocks": "美股波动→资金涌入国债（避险）" if (vix_val and vix_val > 18) else "正常",
+        "treasury_vs_gold": "国债与黄金同向回落·现金为王信号增强" if (us10y and us10y > 4.3) else "正常",
+        "credit_spread_warning": credit_txt,
+    }
+
+    # Preserve central-bank blocks the pipeline does not fetch
+    def _cb(name):
+        old = prev_cb.get(name) or {}
+        return {
+            "balance_sheet": old.get("balance_sheet", "待更新"),
+            "trend": old.get("trend", "待更新"),
+            "rate": old.get("rate", "待更新"),
+            "gold_reserves": old.get("gold_reserves", "待更新"),
+        }
+
+    gold_prev = prev.get('gold_flows') or {}
+    oil_prev = prev.get('oil_flows') or {}
+    comm_prev = prev.get('commodity_index') or {}
 
     output = {
         "updated": now_bj_str(),
         "week_of": today,
-        "data_source": "FRED (DGS10/DGS30/DTWEXBGS/VIXCLS/DFF/WALCL/M2SL) + akshare (commodities)",
+        "data_source": "FRED (DGS10/DGS30/DGS5/DGS2/T10Y2Y/DTWEXBGS/VIXCLS/DFF/WALCL/M2SL/BAMLH0A0HYM2/BAMLH0A3HYC/DEX*/A091RC1Q027SBEA) + akshare (commodities)",
         "bonds": {
-            "us_10y": data.get('us10y'),
+            "us_10y": us10y,
             "us_30y": us30y,
-            "us_5y": round(data.get('us10y', 4.5) - 0.25, 2) if data.get('us10y') else None,
+            "us_5y": us5y if us5y is not None else prev_bonds.get('us_5y'),
+            "us_2y": us2y if us2y is not None else prev_bonds.get('us_2y'),
             "spread_30y_10y": spread,
+            "spread_10y_2y": spread_2s10s,
             "yield_curve": yc_status,
-            "seesaw": {
-                "treasury_vs_stocks": "科技股抛售→资金涌入国债（避险）" if vix_val and vix_val > 18 else "正常",
-                "treasury_vs_gold": "国债与黄金同跌·现金为王信号增强" if (data.get('us10y') and data['us10y'] > 4.3) else "正常",
-                "credit_spread_warning": "HY利差扩大→信用市场压力上升" if vix_val and vix_val > 20 else "正常"
-            }
+            "seesaw": seesaw,
         },
         "central_banks": {
             "fed": {
                 "balance_sheet": fed_bs_str,
                 "trend": fed_trend,
                 "rate": fed_rate_str,
-                "next_meeting": "2026年7月FOMC",
-                "gold_reserves": "8,133吨"
+                "next_meeting": prev_fed.get('next_meeting', "待确认"),
+                "gold_reserves": prev_fed.get('gold_reserves', "8,133吨"),
             },
-            "ecb": {"balance_sheet": "€3.4万亿", "trend": "6月已加息25bp至2.40%", "rate": "2.40%", "gold_reserves": "504吨"},
-            "boj": {"balance_sheet": "¥760万亿", "trend": "6月16日加息至1.00%", "rate": "1.00%", "gold_reserves": "846吨"},
-            "pboc": {"balance_sheet": "¥44万亿", "trend": "全球唯一降息·3.00→2.90%", "rate": "2.90%", "gold_reserves": "2,332吨"}
+            "ecb": _cb("ecb"),
+            "boj": _cb("boj"),
+            "pboc": _cb("pboc"),
         },
         "macro_fred": {
-            "fed_balance_trillion": fed_bs,
-            "m2_trillion": m2_val,
-            "fed_rate_pct": fed_rate,
-            "dgs30_pct": us30y,
-            "net_interest_trillion": round(net_int / 1000, 2) if net_int else None
+            "fed_balance_trillion": fed_bs if fed_bs is not None else prev_macro.get('fed_balance_trillion'),
+            "m2_trillion": m2_val if m2_val is not None else prev_macro.get('m2_trillion'),
+            "fed_rate_pct": fed_rate if fed_rate is not None else prev_macro.get('fed_rate_pct'),
+            "dgs30_pct": us30y if us30y is not None else prev_macro.get('dgs30_pct'),
+            "net_interest_trillion": round(net_int / 1000, 2) if net_int else prev_macro.get('net_interest_trillion'),
         },
-        "gold_flows": {"central_bank_purchases": {"2024_total": "1,037吨", "2025_q1": "289吨", "trend": "央行购金不减"}, "etf_flows": {"trend": "黄金从ATH跌-29%·央行独自接盘"}},
-        "oil_flows": {"wti_price": data.get('wti'), "spr_level": "3.7亿桶", "producer_discipline": "OPEC+减产·伊朗和平恢复出口"},
-        "commodity_index": {"trend": "铜受强美元+科技股抛售压制·AI基建中长期看涨"},
+        "gold_flows": gold_prev if gold_prev else {"central_bank_purchases": {"trend": "待更新"}, "etf_flows": {"trend": "待更新"}},
+        "oil_flows": {
+            "wti_price": data.get('wti') if data.get('wti') is not None else oil_prev.get('wti_price'),
+            "spr_level": oil_prev.get('spr_level', "待更新"),
+            "producer_discipline": oil_prev.get('producer_discipline', "待更新"),
+        },
+        "commodity_index": comm_prev if comm_prev else {"trend": "待更新"},
         "fx_rates": {k: (round(v, 3) if isinstance(v, (int, float)) else v) for k, v in fx_rates.items()},
-        "currency_flows": {"dxy_signal": dxy_signal, "dxy": dxy_val}
+        "currency_flows": {
+            "dxy_signal": dxy_signal,
+            "dxy": dxy_val if dxy_val is not None else prev.get('currency_flows', {}).get('dxy'),
+        },
     }
+    if prev.get('notes'):
+        output['notes'] = prev['notes']
 
-    cf_path = BASE_DIR / "capital_flows_latest.json"
     with open(cf_path, 'w', encoding='utf-8') as f:
         json.dump(output, f, ensure_ascii=False, indent=2)
     log(f"  Saved: capital_flows_latest.json")

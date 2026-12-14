@@ -1,79 +1,82 @@
 {
-  "updated": "2026-11-15 09:02",
-  "week_of": "2026-11-15",
-  "data_source": "FRED (DGS10/DGS30/DTWEXBGS/VIXCLS/DFF/WALCL/M2SL) + akshare (commodities)",
-  "bonds": {
-    "us_10y": 5.1,
-    "us_30y": 5.43,
-    "us_5y": 4.85,
-    "spread_30y_10y": 0.33,
-    "yield_curve": "陡峭化",
-    "seesaw": {
-      "treasury_vs_stocks": "科技股抛售→资金涌入国债（避险）",
-      "treasury_vs_gold": "国债与黄金同跌·现金为王信号增强",
-      "credit_spread_warning": "正常"
-    }
+ "updated": "2026-12-14 23:20",
+ "week_of": "2026-12-14",
+ "data_source": "FRED (DGS10/DGS30/DGS5/DGS2/DTWEXBGS/VIXCLS/DFF/WALCL/M2SL/BAMLH0A0HYM2/BAMLH0A3HYC/ECBDFR/A091RC1Q027SBEA) + akshare (GC/CL) + Sina (USDJPY/USDCNH/USDKRW/EURUSD)",
+ "bonds": {
+  "us_10y": 4.93,
+  "us_30y": 5.3,
+  "us_5y": 4.78,
+  "spread_30y_10y": 0.37,
+  "yield_curve": "平坦化（2s10s 14bp，两年低位；30s10s 37bp）",
+  "seesaw": {
+   "treasury_vs_stocks": "12/10 美股大跌（道指 −1,587、纳指 −3%），国债获避险买盘；10Y 4.93%",
+   "treasury_vs_gold": "黄金 3,753→3,715；10Y 4.93%→约4.90%；国债与黄金同向回落，现金为王信号仍强",
+   "credit_spread_warning": "HY 376bp / CCC 1,381bp（12/10）：在扩，未破 400/1,500"
   },
-  "central_banks": {
-    "fed": {
-      "balance_sheet": "$6.8万亿",
-      "trend": "QT收缩中",
-      "rate": "3.88%",
-      "next_meeting": "2026年7月FOMC",
-      "gold_reserves": "8,133吨"
-    },
-    "ecb": {
-      "balance_sheet": "€3.4万亿",
-      "trend": "6月已加息25bp至2.40%",
-      "rate": "2.40%",
-      "gold_reserves": "504吨"
-    },
-    "boj": {
-      "balance_sheet": "¥760万亿",
-      "trend": "6月16日加息至1.00%",
-      "rate": "1.00%",
-      "gold_reserves": "846吨"
-    },
-    "pboc": {
-      "balance_sheet": "¥44万亿",
-      "trend": "全球唯一降息·3.00→2.90%",
-      "rate": "2.90%",
-      "gold_reserves": "2,332吨"
-    }
+  "us_2y": 4.78,
+  "spread_10y_2y": 0.14
+ },
+ "central_banks": {
+  "fed": {
+   "balance_sheet": "$6.74万亿",
+   "trend": "QT停滞：11/25→12/09 两周 +$11B；资产负债表不再收缩",
+   "rate": "4.14%",
+   "next_meeting": "2027年1月FOMC（待确认）",
+   "gold_reserves": "8,133吨"
   },
-  "macro_fred": {
-    "fed_balance_trillion": 6.76,
-    "m2_trillion": 23.41,
-    "fed_rate_pct": 3.88,
-    "dgs30_pct": 5.43,
-    "net_interest_trillion": 1.33
+  "ecb": {
+   "balance_sheet": "€3.4万亿",
+   "trend": "高息周期；存款便利利率 2.50%（12/14）",
+   "rate": "2.50%",
+   "gold_reserves": "504吨"
   },
-  "gold_flows": {
-    "central_bank_purchases": {
-      "2024_total": "1,037吨",
-      "2025_q1": "289吨",
-      "trend": "央行购金不减"
-    },
-    "etf_flows": {
-      "trend": "黄金从ATH跌-29%·央行独自接盘"
-    }
+  "boj": {
+   "balance_sheet": "¥760万亿",
+   "trend": "高息周期；日元 161.8，BOJ 承压",
+   "rate": "1.00%",
+   "gold_reserves": "846吨"
   },
-  "oil_flows": {
-    "wti_price": null,
-    "spr_level": "3.7亿桶",
-    "producer_discipline": "OPEC+减产·伊朗和平恢复出口"
-  },
-  "commodity_index": {
-    "trend": "铜受强美元+科技股抛售压制·AI基建中长期看涨"
-  },
-  "fx_rates": {
-    "usdjpy": 158.23,
-    "usdkrw": 1361.89,
-    "usdcnh": 6.676,
-    "usdeur": 1.115
-  },
-  "currency_flows": {
-    "dxy_signal": "DXY=103.4>101=向心坍缩加速",
-    "dxy": 103.41
+  "pboc": {
+   "balance_sheet": "¥44万亿",
+   "trend": "全球唯一降息·2.90%",
+   "rate": "2.90%",
+   "gold_reserves": "2,332吨"
   }
+ },
+ "macro_fred": {
+  "fed_balance_trillion": 6.743,
+  "m2_trillion": 23.533,
+  "fed_rate_pct": 4.14,
+  "dgs30_pct": 5.3,
+  "net_interest_trillion": 1.33
+ },
+ "gold_flows": {
+  "central_bank_purchases": {
+   "2024_total": "1,037吨",
+   "2025_q1": "289吨",
+   "trend": "央行购金不减；中国央行连续23个月增持（9月+23吨）"
+  },
+  "etf_flows": {
+   "trend": "黄金自 $4,156 高点回落约10%（12/11 $3,753）；央行仍是托底"
+  }
+ },
+ "oil_flows": {
+  "wti_price": 76.93,
+  "spr_level": "2.795亿桶（11/06，0分位）",
+  "producer_discipline": "OPEC+裂痕：伊拉克要求增产；伊朗战争溢价反复；全球库存低位；Goldman 下调需求预测"
+ },
+ "commodity_index": {
+  "trend": "强美元+AI信用收缩压制工业品；铜/电力仍是AI基建瓶颈"
+ },
+ "fx_rates": {
+  "usdjpy": 161.79,
+  "usdkrw": 1322.82,
+  "usdcnh": 6.6987,
+  "usdeur": 1.0747
+ },
+ "currency_flows": {
+  "dxy_signal": "DXY 104.8 > 101 = 虹吸顶点区；未逆转；广义美元 124.59（12/04）近高位",
+  "dxy": 104.81
+ },
+ "notes": "更新至 2026-12-14：Fed/美债/美元/信用/GOR 已刷新；DXY 沿用 12/10 报告 104.81（12/14 未取到新 DXY）；VIX 为 12/11 FRED；HY/CCC 为 12/10 FRED；GOR 48.79（12/11）/47.44（12/14 盘中）；ECB/BOJ/PBOC/黄金储备等非美数据部分沿用 11/15 版本；净利息为 FRED 年化口径 1.33T（12/10 文档 FY2026 口径为 1.052T）。"
 }
